@@ -34,7 +34,7 @@ ARTICLES = [
  "dept": "22", "act": "degorgement", "date": "2026-09-30",
  "titre": 'Fosse septique qui déborde (22) : que faire — Les Plombiers Bretons',
  "h1": "Fosse septique qui déborde dans les Côtes-d'Armor&nbsp;: que faire dans l'heure",
- "meta": "Fosse septique qui déborde dans les Côtes-d'Armor : les gestes immédiats, les 3 causes possibles, et quand appeler. Pompage 7j/7 au 02 20 05 00 76.",
+ "meta": "Fosse septique qui déborde dans les Côtes-d'Armor : les gestes immédiats, les 3 causes possibles, et quand appeler. Pompage 7j/7 au 02 20 06 00 75.",
  "mots_cles": ("fosse septique qui déborde, vidange fosse septique Côtes-d'Armor, "
                "assainissement non collectif 22, urgence fosse Saint-Brieuc"),
  "chapo": ("Un regard qui affleure, une odeur qui monte dans le jardin, des WC qui "
@@ -147,7 +147,7 @@ ARTICLES = [
  "dept": "29", "act": "plomberie", "date": "2026-09-30",
  "titre": 'Canalisation gelée (29) : dégeler sans casser — Les Plombiers Bretons',
  "h1": 'Canalisation gelée en Finistère&nbsp;: dégeler sans faire éclater le tuyau',
- "meta": "Canalisation gelée en Finistère : la méthode pour dégeler sans faire éclater le tuyau, et quoi vérifier après. Plombier d'urgence au 02 20 05 00 76.",
+ "meta": "Canalisation gelée en Finistère : la méthode pour dégeler sans faire éclater le tuyau, et quoi vérifier après. Plombier d'urgence au 02 20 06 00 75.",
  "mots_cles": ("canalisation gelée Finistère, tuyau gelé que faire, plombier urgence "
                "Brest, dégeler canalisation, résidence secondaire gel 29"),
  "chapo": ("Il a gelé cette nuit, le robinet crache un filet puis plus rien. La "
@@ -258,7 +258,7 @@ ARTICLES = [
  "dept": "29", "act": "degorgement", "date": "2026-09-30",
  "titre": "Eaux usées qui remontent (29) : d'où ça vient — Les Plombiers Bretons",
  "h1": "L'eau remonte dans la douche à Brest ou Quimper&nbsp;: siphon, collecteur ou réseau public&nbsp;?",
- "meta": "L'eau remonte dans la douche à Brest ou Quimper : le test qui localise le bouchon et dit qui doit payer. Débouchage 7j/7 au 02 20 05 00 76.",
+ "meta": "L'eau remonte dans la douche à Brest ou Quimper : le test qui localise le bouchon et dit qui doit payer. Débouchage 7j/7 au 02 20 06 00 75.",
  "mots_cles": ("eaux usées qui remontent douche, refoulement canalisation Brest, "
                "débouchage Quimper, bouchon collecteur Finistère, qui paie débouchage"),
  "chapo": ("Quand une eau grise et odorante remonte par la bonde de douche, ce n'est "
@@ -372,7 +372,7 @@ ARTICLES = [
  "dept": "35", "act": "degorgement", "date": "2026-09-30",
  "titre": 'Colonne bouchée à Rennes : qui appelle, qui paie — Les Plombiers Bretons',
  "h1": "Colonne d'eaux usées bouchée à Rennes&nbsp;: qui appelle, qui paie, en combien de temps",
- "meta": "Colonne d'eaux usées bouchée en immeuble à Rennes : reconnaître un problème collectif, prévenir le syndic, faire intervenir. 7j/7 au 02 20 05 00 76.",
+ "meta": "Colonne d'eaux usées bouchée en immeuble à Rennes : reconnaître un problème collectif, prévenir le syndic, faire intervenir. 7j/7 au 02 20 06 00 75.",
  "mots_cles": ("colonne eaux usées bouchée Rennes, débouchage colonne immeuble, "
                "syndic canalisation bouchée, dégorgement copropriété Ille-et-Vilaine"),
  "chapo": ("Dans un immeuble, un refoulement n'est presque jamais une affaire "
@@ -486,7 +486,7 @@ ARTICLES = [
  "dept": "35", "act": "plomberie", "date": "2026-09-30",
  "titre": 'Dégât des eaux du voisin (35) : que faire vite — Les Plombiers Bretons',
  "h1": 'Dégât des eaux venant du voisin en Ille-et-Vilaine&nbsp;: les gestes des deux premières heures',
- "meta": "De l'eau coule chez vous depuis le logement du dessus en Ille-et-Vilaine : l'ordre des gestes et les preuves à réunir. Urgence au 02 20 05 00 76.",
+ "meta": "De l'eau coule chez vous depuis le logement du dessus en Ille-et-Vilaine : l'ordre des gestes et les preuves à réunir. Urgence au 02 20 06 00 75.",
  "mots_cles": ("dégât des eaux voisin, fuite plafond appartement Rennes, constat "
                "amiable dégât des eaux, recherche de fuite Ille-et-Vilaine"),
  "chapo": ("Une auréole qui s'étend au plafond, un goutte-à-goutte qui devient filet, "
@@ -596,7 +596,7 @@ ARTICLES = [
  "dept": "56", "act": "plomberie", "date": "2026-09-30",
  "titre": 'Chauffe-eau qui fuit (56) : réparer ou changer — Les Plombiers Bretons',
  "h1": 'Chauffe-eau qui fuit dans le Morbihan&nbsp;: couper, limiter les dégâts, et ce qui se répare vraiment',
- "meta": 'Chauffe-eau qui fuit dans le Morbihan : 4 points de fuite, 4 verdicts. Savoir si cela se répare avant de payer un appareil neuf. 02 20 05 00 76.',
+ "meta": 'Chauffe-eau qui fuit dans le Morbihan : 4 points de fuite, 4 verdicts. Savoir si cela se répare avant de payer un appareil neuf. 02 20 06 00 75.',
  "mots_cles": ("chauffe-eau qui fuit, ballon d'eau chaude fuite Vannes, groupe de "
                "sécurité qui coule, remplacement chauffe-eau Morbihan, plombier Lorient"),
  "chapo": ("Un chauffe-eau qui goutte n'est pas forcément un chauffe-eau à "
@@ -715,7 +715,7 @@ ARTICLES = [
  "titre": "WC bouché (22) : les gestes avant le dépanneur — Les Plombiers Bretons",
  "h1": "WC bouché dans les Côtes-d'Armor&nbsp;: les gestes qui marchent, et ceux qui aggravent",
  "meta": ("WC bouché dans les Côtes-d'Armor : la ventouse bien utilisée, ce qu'il ne "
-          "faut jamais verser, et quand appeler. Débouchage 7j/7 au 02 20 05 00 76."),
+          "faut jamais verser, et quand appeler. Débouchage 7j/7 au 02 20 06 00 75."),
  "mots_cles": ("WC bouché que faire, débouchage WC Saint-Brieuc, ventouse WC, "
                "déboucheur chimique danger, plombier urgence Côtes-d'Armor"),
  "chapo": ("La cuvette est pleine, le niveau ne descend pas, et la tentation est de "
@@ -809,7 +809,7 @@ ARTICLES = [
  "titre": "Cave inondée après un orage (22) : que faire — Les Plombiers Bretons",
  "h1": "Cave ou sous-sol inondé dans les Côtes-d'Armor&nbsp;: pomper, mais dans le bon ordre",
  "meta": ("Cave inondée après un orage dans les Côtes-d'Armor : couper l'électricité, "
-          "pomper sans aggraver, et trouver l'origine. Pompage 7j/7 au 02 20 05 00 76."),
+          "pomper sans aggraver, et trouver l'origine. Pompage 7j/7 au 02 20 06 00 75."),
  "mots_cles": ("cave inondée que faire, pompage cave Saint-Brieuc, sous-sol inondé "
                "orage, remontée de nappe Côtes-d'Armor, pompe vide-cave"),
  "chapo": ("Vingt centimètres d'eau dans le sous-sol après une nuit d'orage, et le "
@@ -904,7 +904,7 @@ ARTICLES = [
  "titre": "Odeur d'égout dans la maison (22) : d'où ça vient — Les Plombiers Bretons",
  "h1": "Odeur d'égout dans la maison&nbsp;: siphon désamorcé, ventilation bouchée ou réseau en cause",
  "meta": ("Odeur d'égout dans une maison des Côtes-d'Armor : les 4 causes possibles, le "
-          "test du verre d'eau, et quand appeler. Intervention 7j/7 au 02 20 05 00 76."),
+          "test du verre d'eau, et quand appeler. Intervention 7j/7 au 02 20 06 00 75."),
  "mots_cles": ("odeur d'égout maison, siphon désamorcé, ventilation primaire bouchée, "
                "mauvaise odeur canalisation Côtes-d'Armor"),
  "chapo": ("Une odeur d'égout qui apparaît dans une pièce n'est jamais anodine, mais "
@@ -996,7 +996,7 @@ ARTICLES = [
  "titre": "Fuite enterrée entre compteur et maison (22) — Les Plombiers Bretons",
  "h1": "Fuite enterrée entre le compteur et la maison&nbsp;: la repérer avant de creuser",
  "meta": ("Facture d'eau anormale dans les Côtes-d'Armor : localiser une fuite enterrée "
-          "sans creuser au hasard, et faire jouer l'écrêtement. 02 20 05 00 76."),
+          "sans creuser au hasard, et faire jouer l'écrêtement. 02 20 06 00 75."),
  "mots_cles": ("fuite enterrée, facture d'eau anormale, recherche de fuite "
                "Côtes-d'Armor, compteur qui tourne, dégrèvement fuite"),
  "chapo": ("Une facture d'eau qui double sans explication, un compteur qui tourne "
@@ -1087,7 +1087,7 @@ ARTICLES = [
  "dept": "22", "act": "plomberie", "date": "2026-09-30",
  "titre": "Plus d'eau chaude (22) : les 4 vérifications — Les Plombiers Bretons",
  "h1": "Plus d'eau chaude dans les Côtes-d'Armor&nbsp;: quatre vérifications avant d'appeler",
- "meta": "Plus d'eau chaude dans les Côtes-d'Armor : contacteur, disjoncteur, thermostat ou résistance ? Les vérifications avant d'appeler. 02 20 05 00 76.",
+ "meta": "Plus d'eau chaude dans les Côtes-d'Armor : contacteur, disjoncteur, thermostat ou résistance ? Les vérifications avant d'appeler. 02 20 06 00 75.",
  "mots_cles": ("plus d'eau chaude, ballon qui ne chauffe plus, contacteur jour nuit, "
                "résistance chauffe-eau, dépannage Saint-Brieuc"),
  "chapo": ("Une panne d'eau chaude est rarement une panne d'appareil. Dans une bonne "
@@ -1179,7 +1179,7 @@ ARTICLES = [
  "titre": "Radiateur ou chauffage qui fuit (22) : que faire — Les Plombiers Bretons",
  "h1": "Radiateur qui fuit dans les Côtes-d'Armor&nbsp;: isoler la fuite sans vider le circuit",
  "meta": ("Radiateur ou circuit de chauffage qui fuit dans les Côtes-d'Armor : isoler, "
-          "limiter les dégâts, et ce qui se répare. Plombier 7j/7 au 02 20 05 00 76."),
+          "limiter les dégâts, et ce qui se répare. Plombier 7j/7 au 02 20 06 00 75."),
  "mots_cles": ("radiateur qui fuit, fuite circuit chauffage, purgeur qui goutte, "
                "pression chaudière qui baisse, plombier chauffage Côtes-d'Armor"),
  "chapo": ("Une flaque sous un radiateur au premier jour de chauffe, c'est presque un "
@@ -1276,7 +1276,7 @@ ARTICLES = [
  "titre": "Évier de cuisine bouché (29) : la bonne méthode — Les Plombiers Bretons",
  "h1": "Évier de cuisine bouché en Finistère&nbsp;: pourquoi l'eau chaude ne suffit plus",
  "meta": ("Évier de cuisine bouché en Finistère : démonter le siphon sans dégât, ce "
-          "qu'il ne faut pas verser, et quand le bouchon est plus loin. 02 20 05 00 76."),
+          "qu'il ne faut pas verser, et quand le bouchon est plus loin. 02 20 06 00 75."),
  "mots_cles": ("évier bouché que faire, bouchon de graisse canalisation, débouchage "
                "cuisine Brest, siphon évier, dégorgement Finistère"),
  "chapo": ("Un évier de cuisine se bouche presque toujours pour la même raison&nbsp;: la "
@@ -1369,7 +1369,7 @@ ARTICLES = [
  "titre": "Racines dans la canalisation (29) : les signes — Les Plombiers Bretons",
  "h1": "Racines dans une canalisation enterrée&nbsp;: le bouchon qui revient toujours",
  "meta": ("Canalisation envahie par les racines en Finistère : reconnaître les signes, "
-          "l'inspection caméra et les vraies solutions. Dégorgement au 02 20 05 00 76."),
+          "l'inspection caméra et les vraies solutions. Dégorgement au 02 20 06 00 75."),
  "mots_cles": ("racines canalisation, bouchon qui revient, inspection caméra "
                "canalisation, hydrocurage racines Finistère, canalisation enterrée"),
  "chapo": ("Un bouchon qui revient tous les six mois au même endroit n'est pas une "
@@ -1464,7 +1464,7 @@ ARTICLES = [
  "titre": "Regard d'assainissement qui déborde (29) — Les Plombiers Bretons",
  "h1": "Regard qui déborde dans le jardin&nbsp;: ce que cela dit de votre réseau",
  "meta": ("Regard d'assainissement qui déborde en Finistère : lire le niveau dans les "
-          "regards pour situer le bouchon, et savoir qui intervient. 02 20 05 00 76."),
+          "regards pour situer le bouchon, et savoir qui intervient. 02 20 06 00 75."),
  "mots_cles": ("regard qui déborde, regard assainissement plein, bouchon branchement "
                "eaux usées, débouchage Finistère, limite de propriété assainissement"),
  "chapo": ("Le regard du jardin est plein, parfois il déborde, et la maison commence à "
@@ -1558,7 +1558,7 @@ ARTICLES = [
  "titre": "Fuite sous l'évier (29) : couper vite, réparer juste — Les Plombiers Bretons",
  "h1": "Fuite sous l'évier ou le lavabo&nbsp;: couper en trente secondes, puis chercher",
  "meta": ("Fuite sous l'évier ou le lavabo en Finistère : couper la bonne vanne, "
-          "identifier le point de fuite et éviter le meuble gonflé. 02 20 05 00 76."),
+          "identifier le point de fuite et éviter le meuble gonflé. 02 20 06 00 75."),
  "mots_cles": ("fuite sous évier, flexible qui fuit, robinet d'arrêt sous évier, "
                "joint siphon qui fuit, plombier urgence Brest"),
  "chapo": ("Une fuite sous un meuble de cuisine se remarque toujours trop tard&nbsp;: "
@@ -1650,7 +1650,7 @@ ARTICLES = [
  "titre": "Chasse d'eau qui fuit (29) : la facture invisible — Les Plombiers Bretons",
  "h1": "Chasse d'eau qui fuit en continu&nbsp;: le filet d'eau qui coûte le plus cher",
  "meta": ("Chasse d'eau qui fuit en continu en Finistère : le test du papier, les deux "
-          "pièces en cause et le coût réel du filet d'eau. 02 20 05 00 76."),
+          "pièces en cause et le coût réel du filet d'eau. 02 20 06 00 75."),
  "mots_cles": ("chasse d'eau qui fuit, WC qui coule en permanence, joint de clapet, "
                "robinet flotteur, surconsommation d'eau Finistère"),
  "chapo": ("Un filet d'eau qui ruisselle dans la cuvette ne fait pas de bruit, ne cause "
@@ -1744,7 +1744,7 @@ ARTICLES = [
  "h1": "Plus une goutte au robinet&nbsp;: réseau, vanne, gel ou pompe&nbsp;?",
  "meta": ("Plus d'eau au robinet en Finistère : les vérifications dans l'ordre pour "
           "savoir si c'est le réseau, une vanne, le gel ou votre installation. "
-          "02 20 05 00 76."),
+          "02 20 06 00 75."),
  "mots_cles": ("plus d'eau au robinet, coupure d'eau, pression d'eau faible, vanne "
                "d'arrêt bloquée, plombier urgence Finistère"),
  "chapo": ("Le robinet crachote puis ne donne plus rien. Avant d'appeler qui que ce "
@@ -1842,7 +1842,7 @@ ARTICLES = [
  "titre": "WC bouché en appartement (35) : qui paie quoi — Les Plombiers Bretons",
  "h1": "WC bouché en appartement à Rennes&nbsp;: ce qui vous revient, ce qui revient au syndic",
  "meta": ("WC bouché en appartement à Rennes : distinguer une évacuation privative "
-          "d'une colonne commune, et savoir qui paie. Débouchage au 02 20 05 00 76."),
+          "d'une colonne commune, et savoir qui paie. Débouchage au 02 20 06 00 75."),
  "mots_cles": ("WC bouché appartement, qui paie débouchage location, colonne ou "
                "privatif, débouchage Rennes, charges copropriété canalisation"),
  "chapo": ("En maison, un WC bouché est une affaire simple. En appartement, la même "
@@ -1940,7 +1940,7 @@ ARTICLES = [
  "titre": "Odeur d'égout en appartement (35) : la ventilation — Les Plombiers Bretons",
  "h1": "Odeur d'égout dans un appartement&nbsp;: quand c'est la ventilation de la colonne",
  "meta": ("Odeur d'égout dans un appartement à Rennes : siphons désamorcés, ventilation "
-          "de colonne, clapet aérateur. Le diagnostic et qui intervient. 02 20 05 00 76."),
+          "de colonne, clapet aérateur. Le diagnostic et qui intervient. 02 20 06 00 75."),
  "mots_cles": ("odeur d'égout appartement, siphon désamorcé, ventilation colonne "
                "immeuble, clapet aérateur, mauvaise odeur salle de bain Rennes"),
  "chapo": ("En appartement, une odeur d'égout se règle presque toujours en deux temps&nbsp;: "
@@ -2035,7 +2035,7 @@ ARTICLES = [
  "titre": "Douche qui s'évacue mal (35) : agir avant le bouchon — Les Plombiers Bretons",
  "h1": "Douche ou baignoire qui s'évacue lentement&nbsp;: le signal qu'il ne faut pas laisser passer",
  "meta": ("Douche qui s'évacue lentement en Ille-et-Vilaine : pourquoi c'est un bouchon "
-          "en formation, comment le traiter tôt, et ce qui ne marche pas. 02 20 05 00 76."),
+          "en formation, comment le traiter tôt, et ce qui ne marche pas. 02 20 06 00 75."),
  "mots_cles": ("douche qui s'évacue mal, eau stagnante douche, bonde bouchée cheveux, "
                "évacuation lente salle de bain, débouchage Ille-et-Vilaine"),
  "chapo": ("Une douche qui met une minute à se vider n'est pas encore bouchée&nbsp;: "
@@ -2134,7 +2134,7 @@ ARTICLES = [
  "dept": "35", "act": "plomberie", "date": "2026-09-30",
  "titre": "Lave-linge qui inonde (35) : couper et comprendre — Les Plombiers Bretons",
  "h1": "Lave-linge ou lave-vaisselle qui inonde&nbsp;: couper d'abord, comprendre ensuite",
- "meta": "Lave-linge ou lave-vaisselle qui inonde en Ille-et-Vilaine : couper, distinguer l'appareil du raccordement, protéger le voisin. 02 20 05 00 76.",
+ "meta": "Lave-linge ou lave-vaisselle qui inonde en Ille-et-Vilaine : couper, distinguer l'appareil du raccordement, protéger le voisin. 02 20 06 00 75.",
  "mots_cles": ("lave-linge qui inonde, lave-vaisselle fuite, vidange qui refoule, "
                "aquastop, dégât des eaux électroménager Rennes"),
  "chapo": ("Une flaque devant le lave-linge peut venir de l'appareil, de son "
@@ -2232,7 +2232,7 @@ ARTICLES = [
  "h1": "Fuite encastrée dans une dalle ou une cloison&nbsp;: la trouver sans tout casser",
  "meta": ("Fuite encastrée dans une dalle ou une cloison en Ille-et-Vilaine : caméra "
           "thermique, gaz traceur, mise en pression. Localiser avant d'ouvrir. "
-          "02 20 05 00 76."),
+          "02 20 06 00 75."),
  "mots_cles": ("fuite encastrée, recherche de fuite non destructive, caméra thermique "
                "fuite, gaz traceur, fuite sous dalle Rennes"),
  "chapo": ("Une tache qui s'élargit au sol, une plinthe qui gondole, un mur humide sans "
@@ -2327,7 +2327,7 @@ ARTICLES = [
  "dept": "35", "act": "plomberie", "date": "2026-09-30",
  "titre": "Ma fuite coule chez le voisin (35) : que faire — Les Plombiers Bretons",
  "h1": "C'est chez vous que ça fuit et ça coule chez le voisin&nbsp;: la bonne conduite",
- "meta": "Votre fuite atteint le logement du dessous en Ille-et-Vilaine : couper, prévenir, constater, déclarer. L'ordre qui évite les litiges. 02 20 05 00 76.",
+ "meta": "Votre fuite atteint le logement du dessous en Ille-et-Vilaine : couper, prévenir, constater, déclarer. L'ordre qui évite les litiges. 02 20 06 00 75.",
  "mots_cles": ("fuite chez le voisin du dessous, constat amiable dégât des eaux, "
                "responsabilité fuite appartement, assurance dégât des eaux Rennes"),
  "chapo": ("Il y a une abondante littérature sur ce qu'il faut faire quand l'eau vient "
@@ -2428,7 +2428,7 @@ ARTICLES = [
  "titre": "WC bouché en location saisonnière (56) : réagir — Les Plombiers Bretons",
  "h1": "WC bouché en location saisonnière&nbsp;: réagir vite entre deux séjours",
  "meta": ("WC bouché dans une location saisonnière du Morbihan : intervenir entre deux "
-          "séjours, prévenir la récidive, et qui paie. Débouchage 7j/7 au 02 20 05 00 76."),
+          "séjours, prévenir la récidive, et qui paie. Débouchage 7j/7 au 02 20 06 00 75."),
  "mots_cles": ("WC bouché location saisonnière, débouchage Vannes, canalisation "
                "location vacances Morbihan, propriétaire meublé tourisme plomberie"),
  "chapo": ("Un WC bouché dans une location de vacances n'est pas seulement un problème "
@@ -2525,7 +2525,7 @@ ARTICLES = [
  "titre": "Bac à graisse saturé (56) : l'urgence des pros — Les Plombiers Bretons",
  "h1": "Bac à graisse saturé en restaurant&nbsp;: l'urgence qui ferme un service",
  "meta": ("Bac à graisse saturé dans un restaurant du Morbihan : signes d'alerte, "
-          "obligations, fréquence d'entretien et intervention. 02 20 05 00 76."),
+          "obligations, fréquence d'entretien et intervention. 02 20 06 00 75."),
  "mots_cles": ("bac à graisse restaurant, dégraissage bac à graisse, entretien "
                "séparateur de graisses, hydrocurage cuisine professionnelle Morbihan"),
  "chapo": ("Pour un restaurant, une évacuation de cuisine qui lâche un vendredi soir "
@@ -2622,7 +2622,7 @@ ARTICLES = [
  "dept": "56", "act": "degorgement", "date": "2026-09-30",
  "titre": "Pompe de relevage en panne (56) : l'alarme sonne — Les Plombiers Bretons",
  "h1": "Pompe de relevage en panne&nbsp;: l'alarme sonne, combien de temps avez-vous&nbsp;?",
- "meta": "Pompe de relevage en panne dans le Morbihan : que faire quand l'alarme sonne et combien de temps avant le débordement. 02 20 05 00 76.",
+ "meta": "Pompe de relevage en panne dans le Morbihan : que faire quand l'alarme sonne et combien de temps avant le débordement. 02 20 06 00 75.",
  "mots_cles": ("pompe de relevage en panne, alarme poste de relevage, broyeur "
                "assainissement, débordement fosse Morbihan, dépannage pompe eaux usées"),
  "chapo": ("Une pompe de relevage travaille dans l'ombre&nbsp;: tant qu'elle fonctionne, "
@@ -2727,7 +2727,7 @@ ARTICLES = [
  "titre": "Facture d'eau anormale (56) : trouver la fuite — Les Plombiers Bretons",
  "h1": "Facture d'eau qui explose dans le Morbihan&nbsp;: la méthode pour trouver la fuite",
  "meta": ("Facture d'eau anormale dans le Morbihan : isoler la fuite étape par étape, "
-          "et faire jouer l'écrêtement dans les délais. 02 20 05 00 76."),
+          "et faire jouer l'écrêtement dans les délais. 02 20 06 00 75."),
  "mots_cles": ("facture d'eau anormale, fuite invisible, écrêtement facture d'eau, "
                "recherche de fuite Vannes, compteur qui tourne Morbihan"),
  "chapo": ("Une facture d'eau qui double n'est presque jamais une erreur de relevé. "
@@ -2830,7 +2830,7 @@ ARTICLES = [
  "dept": "56", "act": "plomberie", "date": "2026-09-30",
  "titre": "Vanne d'arrêt bloquée (56) : où couper — Les Plombiers Bretons",
  "h1": "Impossible de couper l'eau&nbsp;: quand la vanne d'arrêt refuse de tourner",
- "meta": "Vanne d'arrêt bloquée dans le Morbihan : où couper l'eau quand la vanne générale ne ferme plus, et pourquoi la remplacer. 02 20 05 00 76.",
+ "meta": "Vanne d'arrêt bloquée dans le Morbihan : où couper l'eau quand la vanne générale ne ferme plus, et pourquoi la remplacer. 02 20 06 00 75.",
  "mots_cles": ("vanne d'arrêt bloquée, couper l'eau maison, robinet d'arrêt grippé, "
                "vanne compteur, plombier urgence Morbihan"),
  "chapo": ("Il y a un moment où l'on découvre que la vanne générale ne tourne plus&nbsp;: "
@@ -2926,7 +2926,7 @@ ARTICLES = [
  "titre": "Coup de bélier et bruits dans les tuyaux (56) — Les Plombiers Bretons",
  "h1": "Coup de bélier&nbsp;: le bruit sourd qui finit par casser un raccord",
  "meta": ("Coup de bélier et bruits dans les canalisations dans le Morbihan : d'où "
-          "vient le choc, pourquoi il abîme, et comment le supprimer. 02 20 05 00 76."),
+          "vient le choc, pourquoi il abîme, et comment le supprimer. 02 20 06 00 75."),
  "mots_cles": ("coup de bélier plomberie, bruit dans les tuyaux, canalisation qui "
                "claque, anti-bélier, pression d'eau trop forte Morbihan"),
  "chapo": ("Un claquement sourd dans les murs quand le lave-linge coupe son "
@@ -3036,7 +3036,7 @@ ARTICLES = [
  "titre": "Débouchage nuit et dimanche (22) : qui vient — Les Plombiers Bretons",
  "h1": "Débouchage d'urgence la nuit, le dimanche et les jours fériés dans les Côtes-d'Armor",
  "meta": ("Canalisation bouchée la nuit ou un dimanche dans les Côtes-d'Armor : "
-          "ce que change l'astreinte, ville par ville. Appelez le 02 20 05 00 76."),
+          "ce que change l'astreinte, ville par ville. Appelez le 02 20 06 00 75."),
  "mots_cles": ("débouchage nuit Côtes-d'Armor, plombier dimanche Saint-Brieuc, "
                "dégorgement urgence 24h/24 Lannion, canalisation bouchée jour férié"),
  "chapo": ("Un bouchon ne choisit pas son heure, et il tombe souvent au pire "
@@ -3158,7 +3158,7 @@ ARTICLES = [
  "titre": "Inspection caméra et curage (22) : voir avant — Les Plombiers Bretons",
  "h1": "Inspection caméra et curage de réseau dans les Côtes-d'Armor&nbsp;: voir avant de creuser",
  "meta": ("Bouchon qui revient dans les Côtes-d'Armor : inspection caméra, "
-          "hydrocurage et diagnostic écrit, ville par ville. 02 20 05 00 76."),
+          "hydrocurage et diagnostic écrit, ville par ville. 02 20 06 00 75."),
  "mots_cles": ("inspection caméra canalisation Côtes-d'Armor, hydrocurage "
                "Saint-Brieuc, curage réseau enterré, diagnostic canalisation Dinan"),
  "chapo": ("Quand une canalisation se rebouche trois fois en un an, ce n'est plus "
@@ -3275,7 +3275,7 @@ ARTICLES = [
  "titre": "Recherche de fuite (22) : trouver sans casser — Les Plombiers Bretons",
  "h1": "Recherche de fuite non destructive dans les Côtes-d'Armor&nbsp;: trouver sans casser",
  "meta": ("Recherche de fuite non destructive dans les Côtes-d'Armor : caméra "
-          "thermique, gaz traceur, corrélation. Ville par ville. 02 20 05 00 76."),
+          "thermique, gaz traceur, corrélation. Ville par ville. 02 20 06 00 75."),
  "mots_cles": ("recherche de fuite Côtes-d'Armor, détection fuite non destructive "
                "Saint-Brieuc, caméra thermique fuite, gaz traceur Lannion"),
  "chapo": ("Une tache qui s'élargit, une facture qui double, un mur qui reste "
@@ -3399,7 +3399,7 @@ ARTICLES = [
  "titre": "Dépannage chauffe-eau (22) : réparer ou changer — Les Plombiers Bretons",
  "h1": "Dépannage et remplacement de chauffe-eau dans les Côtes-d'Armor",
  "meta": ("Chauffe-eau en panne dans les Côtes-d'Armor : pièce à bord, "
-          "remplacement, eau douce et anode. Ville par ville. 02 20 05 00 76."),
+          "remplacement, eau douce et anode. Ville par ville. 02 20 06 00 75."),
  "mots_cles": ("dépannage chauffe-eau Côtes-d'Armor, remplacement ballon eau "
                "chaude Saint-Brieuc, anode chauffe-eau eau douce, plombier Dinan"),
  "chapo": ("Un chauffe-eau se répare bien plus souvent qu'on ne le remplace. "
@@ -3523,7 +3523,7 @@ ARTICLES = [
  "titre": "Vidange et pompage (29) : fosses, bacs, relevage — Les Plombiers Bretons",
  "h1": "Vidange et pompage en Finistère&nbsp;: fosses, bacs à graisse et postes de relevage",
  "meta": ("Vidange de fosse, bac à graisse ou poste de relevage en Finistère : "
-          "fréquences, bordereau, délais. Ville par ville. 02 20 05 00 76."),
+          "fréquences, bordereau, délais. Ville par ville. 02 20 06 00 75."),
  "mots_cles": ("vidange fosse septique Finistère, pompage bac à graisse Brest, "
                "poste de relevage Quimper, bordereau de suivi assainissement"),
  "chapo": ("Une vidange n'est pas un dépannage&nbsp;: c'est un entretien qui, fait "
@@ -3642,7 +3642,7 @@ ARTICLES = [
  "titre": "Eaux pluviales bouchées (29) : descentes, regards — Les Plombiers Bretons",
  "h1": "Eaux pluviales bouchées en Finistère&nbsp;: descentes, regards et réseaux enterrés",
  "meta": ("Débordement d'eaux pluviales en Finistère : descente, regard ou réseau "
-          "enterré ? Diagnostic et curage, ville par ville. 02 20 05 00 76."),
+          "enterré ? Diagnostic et curage, ville par ville. 02 20 06 00 75."),
  "mots_cles": ("eaux pluviales bouchées Finistère, descente de gouttière bouchée "
                "Brest, regard eaux pluviales, curage réseau pluvial Quimper"),
  "chapo": ("En Finistère, le réseau d'eaux pluviales travaille beaucoup plus que "
@@ -3764,7 +3764,7 @@ ARTICLES = [
  "titre": "Fermer et rouvrir une maison (29) : la plomberie — Les Plombiers Bretons",
  "h1": "Fermer et rouvrir une maison en Finistère&nbsp;: purge, remise en eau, contrôle",
  "meta": ("Résidence secondaire en Finistère : purger avant l'hiver, remettre en "
-          "eau au printemps, sans casse. Ville par ville. 02 20 05 00 76."),
+          "eau au printemps, sans casse. Ville par ville. 02 20 06 00 75."),
  "mots_cles": ("purge plomberie résidence secondaire Finistère, remise en eau "
                "maison, hivernage plomberie, fermeture maison Crozon"),
  "chapo": ("Les dégâts les plus coûteux que nous constatons en Finistère ne sont "
@@ -3884,7 +3884,7 @@ ARTICLES = [
  "titre": "Dégât des eaux (29) : arrêt, assèchement, dossier — Les Plombiers Bretons",
  "h1": "Dégât des eaux en Finistère&nbsp;: arrêter, assécher, documenter",
  "meta": ("Dégât des eaux en Finistère : arrêt de la fuite, assèchement réel et "
-          "dossier d'assurance. Ville par ville. Urgence au 02 20 05 00 76."),
+          "dossier d'assurance. Ville par ville. Urgence au 02 20 06 00 75."),
  "mots_cles": ("dégât des eaux Finistère, assèchement après fuite Brest, rapport "
                "assurance dégât des eaux, plombier urgence Quimper"),
  "chapo": ("Un dégât des eaux se joue en trois temps, et c'est le troisième qu'on "
@@ -4003,7 +4003,7 @@ ARTICLES = [
  "h1": "Dégorgement en copropriété et en location en Ille-et-Vilaine&nbsp;: qui appelle, qui paie, qui intervient",
  "meta": ("Bouchon en immeuble ou en logement loué en Ille-et-Vilaine : qui "
           "appelle, qui paie, délai d'intervention. Ville par ville. "
-          "02 20 05 00 76."),
+          "02 20 06 00 75."),
  "mots_cles": ("dégorgement copropriété Rennes, débouchage logement locatif "
                "Ille-et-Vilaine, qui paie débouchage locataire, intervention "
                "syndic Saint-Malo"),
@@ -4150,7 +4150,7 @@ ARTICLES = [
  "h1": "Regards, réseaux extérieurs et racines en Ille-et-Vilaine&nbsp;: le bouchon qui vient du jardin",
  "meta": ("Regard qui déborde, réseau enterré bouché, racines dans la "
           "canalisation en Ille-et-Vilaine : diagnostic et curage, ville par "
-          "ville. 02 20 05 00 76."),
+          "ville. 02 20 06 00 75."),
  "mots_cles": ("regard bouché Ille-et-Vilaine, racines dans canalisation Bruz, "
                "curage réseau enterré Betton, débouchage extérieur Pacé"),
  "chapo": ("Quand tous les appareils de la maison s'évacuent mal en même temps, "
@@ -4274,7 +4274,7 @@ ARTICLES = [
  "h1": "Plomberie locative en Ille-et-Vilaine&nbsp;: bailleurs, agences et logements entre deux locataires",
  "meta": ("Urgence plomberie dans un logement loué en Ille-et-Vilaine : "
           "intervention, accès, compte rendu pour bailleurs et agences. "
-          "02 20 05 00 76."),
+          "02 20 06 00 75."),
  "mots_cles": ("plombier logement locatif Ille-et-Vilaine, dépannage plomberie "
                "bailleur Rennes, intervention agence immobilière Vitré, "
                "plomberie entre deux locataires"),
@@ -4402,7 +4402,7 @@ ARTICLES = [
    "facturation au gestionnaire et compte rendu exploitable pour les dossiers "
    "d'assurance."),
   ("Combien de temps pour une urgence dans un logement loué&nbsp;?",
-   "Nous intervenons 24h/24 et 7j/7. Appelez le 02 20 05 00 76&nbsp;: nous "
+   "Nous intervenons 24h/24 et 7j/7. Appelez le 02 20 06 00 75&nbsp;: nous "
    "annonçons un délai réaliste au téléphone en fonction de la commune et de "
    "l'heure, pas un délai de principe."),
  ],
@@ -4416,7 +4416,7 @@ ARTICLES = [
  "h1": "Petites surfaces et colocations en Ille-et-Vilaine&nbsp;: pourquoi la plomberie y lâche plus vite",
  "meta": ("Studio, T2, colocation en Ille-et-Vilaine : chauffe-eau saturé, "
           "évacuations encombrées, fuite en cuisine. Intervention ville par "
-          "ville. 02 20 05 00 76."),
+          "ville. 02 20 06 00 75."),
  "mots_cles": ("plombier studio Rennes, plomberie colocation Ille-et-Vilaine, "
                "chauffe-eau studio trop petit, évacuation bouchée kitchenette"),
  "chapo": ("Une même installation ne vieillit pas de la même façon selon le "
@@ -4543,7 +4543,7 @@ ARTICLES = [
  "h1": "Campings, hôtels et restaurants du Morbihan&nbsp;: curage, entretien et urgences en pleine saison",
  "meta": ("Curage et débouchage pour campings, hôtels et restaurants du "
           "Morbihan : entretien hors saison, urgence en juillet. Ville par "
-          "ville. 02 20 05 00 76."),
+          "ville. 02 20 06 00 75."),
  "mots_cles": ("curage camping Morbihan, débouchage restaurant Vannes, "
                "entretien réseau hôtel Quiberon, urgence sanitaires camping "
                "Sarzeau"),
@@ -4677,7 +4677,7 @@ ARTICLES = [
  "h1": "Réseaux du littoral morbihannais&nbsp;: regards ensablés, exutoires et postes de relevage",
  "meta": ("Sable, sel et nappe haute : pourquoi les réseaux du littoral "
           "morbihannais se bouchent, et comment les entretenir. Ville par "
-          "ville. 02 20 05 00 76."),
+          "ville. 02 20 06 00 75."),
  "mots_cles": ("regard ensablé Morbihan, poste de relevage littoral, curage "
                "réseau bord de mer Guidel, exutoire bouché Sarzeau"),
  "chapo": ("À cinq cents mètres de la mer, un réseau d'assainissement ne "
@@ -4807,7 +4807,7 @@ ARTICLES = [
  "h1": "Résidences secondaires du Morbihan&nbsp;: intervenir quand le propriétaire est à cinq cents kilomètres",
  "meta": ("Fuite dans une résidence secondaire du Morbihan : intervention à "
           "distance, accès, constat photo pour l'assurance. Ville par ville. "
-          "02 20 05 00 76."),
+          "02 20 06 00 75."),
  "mots_cles": ("plombier résidence secondaire Morbihan, fuite maison "
                "inoccupée Sarzeau, intervention propriétaire absent Quiberon, "
                "dégât des eaux maison vide"),
@@ -4931,7 +4931,7 @@ ARTICLES = [
    "vidange est la seule protection réelle."),
   ("Intervenez-vous en urgence sur la presqu'île et à Belle-Île&nbsp;?",
    "Oui, sur l'ensemble du Morbihan. Pour les îles, l'organisation dépend des "
-   "traversées&nbsp;: appelez le 02 20 05 00 76, nous vous annonçons un délai "
+   "traversées&nbsp;: appelez le 02 20 06 00 75, nous vous annonçons un délai "
    "réaliste immédiatement."),
  ],
 },
@@ -4944,7 +4944,7 @@ ARTICLES = [
  "h1": "Calcaire, sel et corrosion dans le Morbihan&nbsp;: ce qui use vos installations avant l'heure",
  "meta": ("Calcaire, air marin et corrosion dans le Morbihan : ce qui use "
           "ballon, robinetterie et réseaux, et comment le ralentir. Ville par "
-          "ville. 02 20 05 00 76."),
+          "ville. 02 20 06 00 75."),
  "mots_cles": ("calcaire plomberie Morbihan, corrosion saline installation "
                "bord de mer, entretien chauffe-eau Pontivy, anode magnésium "
                "ballon"),
@@ -5081,7 +5081,7 @@ ARTICLES = [
  "titre": "Remplacer un ballon d'eau chaude (22) — Les Plombiers Bretons",
  "h1": "Remplacer un ballon d'eau chaude dans les Côtes-d'Armor&nbsp;: volume, délai, pose",
  "meta": ("Ballon d'eau chaude à remplacer dans les Côtes-d'Armor : quel volume, "
-          "quel délai, ce que comprend la pose. Ville par ville. 02 20 05 00 76."),
+          "quel délai, ce que comprend la pose. Ville par ville. 02 20 06 00 75."),
  "mots_cles": ("remplacement ballon eau chaude Côtes-d'Armor, installation "
                "chauffe-eau Saint-Brieuc, pose cumulus Lannion, prix "
                "remplacement chauffe-eau 22"),
@@ -5220,7 +5220,7 @@ ARTICLES = [
    "ou décrivez-la au téléphone&nbsp;: nous partons avec le bon appareil."),
   ("Intervenez-vous en urgence sur une fuite de ballon&nbsp;?",
    "Oui, 24h/24 et 7j/7 dans les Côtes-d'Armor. Une cuve percée ne s'arrête "
-   "pas toute seule&nbsp;: appelez le 02 20 05 00 76 après avoir coupé l'eau "
+   "pas toute seule&nbsp;: appelez le 02 20 06 00 75 après avoir coupé l'eau "
    "et l'électricité."),
  ],
 },
@@ -5233,7 +5233,7 @@ ARTICLES = [
  "h1": "Installer des radiateurs et des sèche-serviettes dans les Côtes-d'Armor",
  "meta": ("Remplacement de radiateurs et pose de sèche-serviettes dans les "
           "Côtes-d'Armor : eau chaude ou électrique, dimensionnement, pose. "
-          "02 20 05 00 76."),
+          "02 20 06 00 75."),
  "mots_cles": ("remplacement radiateur Côtes-d'Armor, pose sèche-serviettes "
                "Saint-Brieuc, radiateur eau chaude Dinan, changer radiateur "
                "fonte 22"),
@@ -5353,7 +5353,7 @@ ARTICLES = [
    "ni un remplacement."),
   ("Intervenez-vous en urgence sur une fuite de radiateur&nbsp;?",
    "Oui, 24h/24 et 7j/7 dans les Côtes-d'Armor. Fermez les deux robinets si "
-   "vous le pouvez et appelez le 02 20 05 00 76."),
+   "vous le pouvez et appelez le 02 20 06 00 75."),
  ],
 },
 
@@ -5364,7 +5364,7 @@ ARTICLES = [
  "titre": "Créer ou refaire des évacuations (22) — Les Plombiers Bretons",
  "h1": "Créer ou refaire des évacuations dans les Côtes-d'Armor&nbsp;: pente, diamètre, ventilation",
  "meta": ("Évacuations à créer ou à refaire dans les Côtes-d'Armor : pente, "
-          "diamètre, ventilation primaire. Ville par ville. 02 20 05 00 76."),
+          "diamètre, ventilation primaire. Ville par ville. 02 20 06 00 75."),
  "mots_cles": ("création évacuation Côtes-d'Armor, refaire évacuation salle de "
                "bain, pente canalisation PVC, déplacer un WC Saint-Brieuc"),
  "chapo": ("Une évacuation qui se bouche tous les six mois n'a pas un problème "
@@ -5490,7 +5490,7 @@ ARTICLES = [
    "premier, parce qu'elle change le prix du simple au double."),
   ("Intervenez-vous en urgence&nbsp;?",
    "Oui, 24h/24 et 7j/7 dans les Côtes-d'Armor pour un refoulement en cours. "
-   "Une reprise d'évacuation, elle, se programme&nbsp;: 02 20 05 00 76."),
+   "Une reprise d'évacuation, elle, se programme&nbsp;: 02 20 06 00 75."),
  ],
 },
 {
@@ -5501,7 +5501,7 @@ ARTICLES = [
  "h1": "Rénover une salle de bain en Finistère&nbsp;: réseaux, évacuations, étanchéité",
  "meta": ("Rénovation de salle de bain en Finistère : ordre des travaux, "
           "réseaux, évacuations, étanchéité, délai réel. Ville par ville. "
-          "02 20 05 00 76."),
+          "02 20 06 00 75."),
  "mots_cles": ("rénovation salle de bain Finistère, plomberie salle d'eau "
                "Brest, remplacer baignoire Quimper, étanchéité douche "
                "italienne"),
@@ -5629,7 +5629,7 @@ ARTICLES = [
   ("Intervenez-vous en urgence pendant une rénovation&nbsp;?",
    "Oui, 24h/24 et 7j/7 en Finistère. Une fuite en cours de chantier, sur le "
    "nôtre ou sur celui d'un autre, se traite tout de suite&nbsp;: "
-   "02 20 05 00 76."),
+   "02 20 06 00 75."),
  ],
 },
 
@@ -5640,7 +5640,7 @@ ARTICLES = [
  "titre": "Remplacer un WC (29) : suspendu, broyeur — Les Plombiers Bretons",
  "h1": "Remplacer un WC en Finistère&nbsp;: posé au sol, suspendu ou broyeur",
  "meta": ("WC à remplacer en Finistère : au sol, suspendu ou broyeur, ce que "
-          "chaque solution impose. Ville par ville. 02 20 05 00 76."),
+          "chaque solution impose. Ville par ville. 02 20 06 00 75."),
  "mots_cles": ("remplacement WC Finistère, pose WC suspendu Brest, WC broyeur "
                "Quimper, changer cuvette toilettes 29"),
  "chapo": ("Remplacer un WC paraît simple, et ça l'est — tant qu'on reste sur "
@@ -5762,7 +5762,7 @@ ARTICLES = [
    "d'envisager autre chose."),
   ("Intervenez-vous en urgence&nbsp;?",
    "Oui, 24h/24 et 7j/7 en Finistère. Une cuvette fêlée ou une fuite à la "
-   "base ne peut pas attendre en étage : 02 20 05 00 76."),
+   "base ne peut pas attendre en étage : 02 20 06 00 75."),
  ],
 },
 
@@ -5774,7 +5774,7 @@ ARTICLES = [
  "h1": "Raccordement au tout-à-l'égout en Finistère&nbsp;: obligations, étapes, contrôle",
  "meta": ("Raccordement au réseau collectif en Finistère : délai légal, "
           "étapes, contrôle de conformité, mise hors service de la fosse. "
-          "02 20 05 00 76."),
+          "02 20 06 00 75."),
  "mots_cles": ("raccordement tout-à-l'égout Finistère, branchement "
                "assainissement collectif Brest, mise hors service fosse "
                "septique, contrôle conformité branchement"),
@@ -5917,7 +5917,7 @@ ARTICLES = [
  "h1": "Remplacer une baignoire par une douche en Ille-et-Vilaine&nbsp;: accès de plain-pied et sécurité",
  "meta": ("Baignoire remplacée par une douche en Ille-et-Vilaine : délai, "
           "accessibilité, barres d'appui, évacuation. Ville par ville. "
-          "02 20 05 00 76."),
+          "02 20 06 00 75."),
  "mots_cles": ("remplacer baignoire par douche Ille-et-Vilaine, douche senior "
                "Rennes, douche plain-pied Saint-Malo, salle de bain PMR 35"),
  "chapo": ("Enjamber une baignoire devient difficile bien avant qu'on se le "
@@ -6058,7 +6058,7 @@ ARTICLES = [
  "h1": "Remplacer robinetterie et colonnes d'alimentation en Ille-et-Vilaine",
  "meta": ("Robinetterie qui fuit, pression faible, colonnes anciennes en "
           "Ille-et-Vilaine : remplacement et reprise d'alimentation. Ville par "
-          "ville. 02 20 05 00 76."),
+          "ville. 02 20 06 00 75."),
  "mots_cles": ("remplacement robinetterie Ille-et-Vilaine, mitigeur "
                "thermostatique Rennes, colonne alimentation plomb, pression "
                "d'eau faible Fougères"),
@@ -6186,7 +6186,7 @@ ARTICLES = [
    "jeunes enfants ou des personnes âgées."),
   ("Intervenez-vous en urgence sur une fuite de robinetterie&nbsp;?",
    "Oui, 24h/24 et 7j/7 en Ille-et-Vilaine. Fermez le robinet d'arrêt de "
-   "l'appareil si vous en avez un, et appelez le 02 20 05 00 76."),
+   "l'appareil si vous en avez un, et appelez le 02 20 06 00 75."),
  ],
 },
 
@@ -6198,7 +6198,7 @@ ARTICLES = [
  "h1": "Installer un poste de relevage en Ille-et-Vilaine&nbsp;: sous-sol, cave, pièce en contrebas",
  "meta": ("Poste de relevage à installer en Ille-et-Vilaine : dimensionnement, "
           "alarme, entretien, sous-sol aménagé. Ville par ville. "
-          "02 20 05 00 76."),
+          "02 20 06 00 75."),
  "mots_cles": ("installation poste de relevage Ille-et-Vilaine, pompe eaux "
                "usées sous-sol Rennes, WC en contrebas, broyeur ou relevage"),
  "chapo": ("Dès qu'une pièce d'eau se trouve plus bas que le collecteur, la "
@@ -6323,7 +6323,7 @@ ARTICLES = [
    "sensible, une alarme autonome sur pile est un vrai plus."),
   ("Intervenez-vous en urgence sur un poste en panne&nbsp;?",
    "Oui, 24h/24 et 7j/7 en Ille-et-Vilaine. Un poste à l'arrêt déborde en "
-   "quelques heures : arrêtez les rejets et appelez le 02 20 05 00 76."),
+   "quelques heures : arrêtez les rejets et appelez le 02 20 06 00 75."),
  ],
 },
 {
@@ -6334,7 +6334,7 @@ ARTICLES = [
  "h1": "Chauffe-eau thermodynamique ou électrique dans le Morbihan&nbsp;: comment choisir au moment du remplacement",
  "meta": ("Remplacer un chauffe-eau dans le Morbihan : électrique ou "
           "thermodynamique, conditions de pose, ce que ça change. Ville par "
-          "ville. 02 20 05 00 76."),
+          "ville. 02 20 06 00 75."),
  "mots_cles": ("chauffe-eau thermodynamique Morbihan, remplacement ballon "
                "Vannes, pompe à chaleur eau chaude Lorient, choisir "
                "chauffe-eau 56"),
@@ -6476,7 +6476,7 @@ ARTICLES = [
  "titre": "Remplacer des canalisations anciennes (56) — Les Plombiers Bretons",
  "h1": "Remplacer des canalisations anciennes dans le Morbihan&nbsp;: plomb, acier galvanisé, cuivre fatigué",
  "meta": ("Canalisations en plomb ou en acier galvanisé dans le Morbihan : "
-          "reconnaître, remplacer, par quoi. Ville par ville. 02 20 05 00 76."),
+          "reconnaître, remplacer, par quoi. Ville par ville. 02 20 06 00 75."),
  "mots_cles": ("remplacement canalisation plomb Morbihan, acier galvanisé "
                "corrodé, refaire plomberie maison ancienne Pontivy, tuyau "
                "multicouche Vannes"),
@@ -6615,7 +6615,7 @@ ARTICLES = [
  "titre": "Poser un clapet anti-retour (56) — Les Plombiers Bretons",
  "h1": "Installer un clapet anti-retour dans le Morbihan&nbsp;: se protéger des refoulements",
  "meta": ("Refoulement d'eaux usées dans le Morbihan : clapet anti-retour, "
-          "pose, entretien, limites. Ville par ville. 02 20 05 00 76."),
+          "pose, entretien, limites. Ville par ville. 02 20 06 00 75."),
  "mots_cles": ("clapet anti-retour Morbihan, refoulement eaux usées Vannes, "
                "protection sous-sol inondé Lorient, clapet assainissement "
                "marée"),

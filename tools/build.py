@@ -1532,7 +1532,7 @@ def page_conseils(page=1, dept=None):
         d_nom, d_num = dept["nom"], dept["num"]
         titre = "Conseils d'urgence %s (%s)%s — Les Plombiers Bretons" % (d_nom, d_num, suffixe)
         desc = ("Que faire en urgence %s %s : %d situations de plomberie et de "
-                "dégorgement expliquées geste par geste. 02 20 05 00 76."
+                "dégorgement expliquées geste par geste. 02 20 06 00 75."
                 % (dept["article"], d_nom, len(tous)))
         h1 = "Conseils d'urgence %s %s" % (dept["article"], d_nom)
         chapo = ("%d situations que nous traitons toute l'année %s %s, expliquées sans "

@@ -6,8 +6,8 @@ SITE = {
     "baseline": "Plomberie · Dégorgement de canalisations",
     # version courte : l'en-tête sticky ne doit jamais repousser le bouton d'appel
     "baseline_courte": "Plomberie · Dégorgement",
-    "tel": "02 20 05 00 76",
-    "tel_lien": "+33220050076",
+    "tel": "02 20 06 00 75",
+    "tel_lien": "+33220060075",
     "email": "contact@les-plombiers-bretons.fr",
     "url": "https://les-plombiers-bretons.fr",
     # Point d'arrivée des formulaires. Le script formulaire.php, à la racine du

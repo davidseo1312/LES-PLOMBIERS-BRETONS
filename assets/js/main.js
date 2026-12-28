@@ -13,8 +13,8 @@
      <form data-endpoint="…"> ; cette constante ne sert que de repli. */
   var FORM_ENDPOINT = "";
   var EMAIL = "contact@les-plombiers-bretons.fr";
-  var TEL = "02 20 05 00 76";
-  var TEL_LIEN = "+33220050076";
+  var TEL = "02 20 06 00 75";
+  var TEL_LIEN = "+33220060075";
 
   /* ---------- Menu mobile ---------- */
   var burger = document.querySelector(".burger");

@@ -4,7 +4,7 @@ Site vitrine statique orienté conversion : **8 pages métier** (plomberie et
 dégorgement × 4 départements bretons) et **58 articles de conseils
 d'urgence** géolocalisés, générés à partir de gabarits uniques.
 
-- **Téléphone :** 02 20 05 00 76 · **E-mail :** contact@les-plombiers-bretons.fr
+- **Téléphone :** 02 20 06 00 75 · **E-mail :** contact@les-plombiers-bretons.fr
 - **Domaine prévu :** https://les-plombiers-bretons.fr (à changer dans `tools/data.py` si besoin)
 - **Zones :** Côtes-d'Armor (22), Finistère (29), Ille-et-Vilaine (35), Morbihan (56)
 
