@@ -1200,8 +1200,12 @@ def ld_article(art, dept):
                   "areaServed": {"@type": "AdministrativeArea",
                                  "name": "%s (%s)" % (dept["nom"], dept["num"])},
                   "provider": {"@type": "LocalBusiness", "name": SITE["nom"]}},
-        "contentLocation": {"@type": "AdministrativeArea",
-                            "name": "%s (%s)" % (dept["nom"], dept["num"])},
+        "contentLocation": ({"@type": "City", "name": art["ville"],
+                             "containedInPlace": {"@type": "AdministrativeArea",
+                                                  "name": "%s (%s)" % (dept["nom"], dept["num"])}}
+                            if art.get("ville") else
+                            {"@type": "AdministrativeArea",
+                             "name": "%s (%s)" % (dept["nom"], dept["num"])}),
         "image": BASE + "/assets/img/photos/" + illustration(art)[0],
     }
 
@@ -1233,7 +1237,8 @@ def ld_entreprise(art, dept):
         "areaServed": [{"@type": "AdministrativeArea",
                         "name": "%s (%s)" % (dept["nom"], dept["num"])}]
                       + [{"@type": "City", "name": v}
-                         for v in ([x for x, _ in art["villes"]]
+                         for v in ([art["ville"]] if art.get("ville") else
+                                   [x for x, _ in art["villes"]]
                                    if art.get("villes") else dept["villes"][:6])],
         "openingHoursSpecification": {
             "@type": "OpeningHoursSpecification",
@@ -1277,7 +1282,8 @@ def ligne_meta(art, dept, act):
             % (picto("horloge", 17), date_fr(TODAY),
                picto("devis", 17), lecture,
                picto("carte", 17), SITE["nom"],
-               clean(act["nom_court"]), dept["article"], dept["nom"]))
+               clean(act["nom_court"]),
+               *(("à", art["ville"]) if art.get("ville") else (dept["article"], dept["nom"]))))
 
 
 # Trois tournures alternées : un lien contextuel identique sur quarante pages
@@ -1300,6 +1306,27 @@ def lien_contextuel(art, dept, act):
     return "      <p>%s</p>\n" % (_RENVOIS[i] % lien)
 
 
+# Communes autour des villes ciblées par les articles de ville : le pied de
+# leur bloc « quartier par quartier » les cite. Ce sont de vraies voisines,
+# pas les premières villes de la liste du département.
+AUTOUR = {
+    "Saint-Brieuc": ["Plérin", "Trégueux", "Ploufragan", "Langueux", "Yffiniac", "Pordic"],
+    "Brest": ["Guipavas", "Le Relecq-Kerhuon", "Plouzané", "Gouesnou", "Bohars",
+              "Plougastel-Daoulas"],
+    "Rennes": ["Cesson-Sévigné", "Saint-Grégoire", "Saint-Jacques-de-la-Lande",
+               "Chantepie", "Pacé", "Bruz"],
+    "Lorient": ["Lanester", "Ploemeur", "Larmor-Plage", "Quéven", "Caudan", "Hennebont"],
+}
+
+
+def de_ville(v):
+    """« de Saint-Brieuc », mais « du Relecq-Kerhuon »."""
+    for prefixe, forme in (("Le ", "du "), ("Les ", "des "), ("La ", "de la ")):
+        if v.startswith(prefixe):
+            return forme + v[len(prefixe):]
+    return "de " + v
+
+
 def bloc_villes(art, dept, act):
     """Tableau des communes couvertes, avec ce qui change d'une ville à l'autre.
 
@@ -1313,15 +1340,23 @@ def bloc_villes(art, dept, act):
         '<li><span class="villes-urg__nom">%s</span>'
         '<span class="villes-urg__note">%s</span></li>' % (v, note)
         for v, note in art["villes"])
-    citees = [v for v, _ in art["villes"]]
+    citees = [v for v, _ in art["villes"]] + [art.get("ville")]
     autres = [v for v in dept["villes"] if v not in citees][:8]
+    if art.get("ville"):
+        # Article de ville : le bloc liste ses quartiers ; le pied rappelle
+        # qu'on couvre toute la ville et les communes autour.
+        pied = (f"Nous intervenons dans tous les quartiers {de_ville(art['ville'])} "
+                f"et dans les communes alentour&nbsp;: "
+                f"{', '.join(AUTOUR.get(art['ville'], autres[:6]))}.")
+    else:
+        pied = (f"Nous intervenons aussi à {', '.join(autres)} et sur l'ensemble des "
+                f"communes {DE[dept['num']]}.")
     return f"""
 <div class="villes-urg" id="villes">
   <h2>{art['villes_titre']}</h2>
   <p>{art['villes_intro']}</p>
   <ul class="villes-urg__liste">{lignes}</ul>
-  <p class="villes-urg__pied">Nous intervenons aussi à {", ".join(autres)} et sur
-    l'ensemble des communes {DE[dept['num']]}. Le délai est toujours annoncé au
+  <p class="villes-urg__pied">{pied} Le délai est toujours annoncé au
     téléphone avant tout déplacement&nbsp;: nous préférons un créneau tenu à une
     promesse large. <a href="tel:{TEL_LIEN}" data-cta="article-villes">Appelez le
     {TEL}</a> pour connaître le nôtre sur votre commune.</p>
@@ -1463,7 +1498,7 @@ def page_article(art):
 
 <article class="hero hero--compact hero--article">
   <div class="container">
-    <span class="eyebrow">Urgence {d_nom} ({d_num}) · {act['nom_court']}</span>
+    <span class="eyebrow">Urgence {art.get("ville") or d_nom} ({d_num}) · {act['nom_court']}</span>
     <h1>{art['h1']}</h1>
     <p class="hero__sub">{art['chapo']}</p>
     <div class="hero__actions">

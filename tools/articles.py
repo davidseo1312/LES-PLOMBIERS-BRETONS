@@ -6748,3 +6748,8 @@ ARTICLES = [
 },
 
 ]
+
+# Articles ciblés sur une ville (la plus peuplée de chaque département) :
+# voir tools/articles_villes.py.
+from articles_villes import ARTICLES_VILLES  # noqa: E402
+ARTICLES += ARTICLES_VILLES
